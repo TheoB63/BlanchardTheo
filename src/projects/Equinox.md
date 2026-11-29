@@ -25,7 +25,7 @@ repo: https://github.com/TheoB63/Equinox
 <!-- lang:fr -->
 ## Le projet
 
-Equinox est un moteur de jeu 3D que je développe en **C++20**, avec un renderer **Vulkan 1.3**, un système de jobs multithread et un éditeur intégré construit avec Dear ImGui. Le dépôt compte aujourd'hui plus de 20 000 lignes de C++.
+Equinox est un moteur de jeu 3D que je développe en **C++20**, avec un renderer **Vulkan 1.3**, un système de jobs multithread et un éditeur intégré construit avec Dear ImGui.
 
 L'objectif n'est pas de concurrencer les moteurs existants, mais de comprendre et de mettre en pratique l'architecture d'un moteur moderne, en construisant chaque brique moi-même : parallélisme, rendu bas niveau, gestion de la mémoire et outils de production.
 
@@ -38,7 +38,7 @@ Je m'appuie sur plusieurs références :
 <!-- lang:en -->
 ## The project
 
-Equinox is a 3D game engine I am building in **C++20**, with a **Vulkan 1.3** renderer, a multithreaded job system and an integrated editor built with Dear ImGui. The repository currently contains more than 20,000 lines of C++.
+Equinox is a 3D game engine I am building in **C++20**, with a **Vulkan 1.3** renderer, a multithreaded job system and an integrated editor built with Dear ImGui.
 
 The goal is not to compete with existing engines, but to understand and apply the architecture of a modern engine by building each part myself: parallelism, low-level rendering, memory management and production tools.
 
